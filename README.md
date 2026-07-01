@@ -1,3 +1,10 @@
+> [!WARNING]
+> **Deprecated and archived.** Log Analytics solutions are now built into the
+> [`terraform-azurerm-log-analytics-workspace`](https://github.com/libre-devops/terraform-azurerm-log-analytics-workspace)
+> module (`libre-devops/log-analytics-workspace/azurerm`), which manages workspaces, their solutions,
+> custom log tables, and Microsoft Sentinel onboarding together. Use that module instead; this repo is
+> read-only and no longer maintained.
+
 ```hcl
 module "law" {
   source = "registry.terraform.io/libre-devops/log-analytics-workspace/azurerm"
